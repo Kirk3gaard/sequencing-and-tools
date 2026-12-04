@@ -48,6 +48,7 @@ T = [
  ("yacrd","yacrd","trim",["ont","hifi"],"natir/yacrd","yacrd",None,"Detects and removes chimeric and low-coverage regions via all-vs-all overlaps.","Chimera screen before assembly.",["artefact"]),
  ("pychopper","Pychopper","trim",["ont"],"epi2me-labs/pychopper","pychopper",None,"Identifies, orients and trims full-length cDNA reads.","Transcriptomics only.",["artefact"]),
  ("barbell","Barbell","trim",["ont"],"rickbeeloo/barbell","barbell",None,"Fast, pattern-aware nanopore demultiplexer that classifies barcode/adapter layouts per read.","Flags concatenated and mis-ligated barcode reads that standard demux keeps; compare against Dorado demux.",["artefact"]),
+ ("whittle","whittle","trim",["ont","hifi"],"erdikilic/whittle","whittle",None,"Trims adapters, barcodes and primers, splits chimeric reads and filters long reads while rewriting MM/ML modification tags, ONT move tables and PacBio kinetics to stay base-consistent.","Use before methylation calling on trimmed reads; other trimmers leave MM/ML offsets wrong (bioRxiv Nov 2026).",["artefact"]),
  ("lima","lima","trim",["hifi"],None,"lima","https://lima.how","PacBio barcode demultiplexing and primer removal.","Standard HiFi demultiplexer.",["artefact"]),
  ("skera","skera","trim",["hifi"],None,"pbskera","https://skera.how","Splits Kinnex/MAS-Seq concatenated arrays into segmented reads.","Required for Kinnex 16S and RNA.",["artefact"]),
  ("hifiadapterfilt","HiFiAdapterFilt","trim",["hifi"],"sheinasim/HiFiAdapterFilt","hifiadapterfilt",None,"Removes HiFi reads containing residual adapter sequence.","Residual adapters still occur in HiFi and break assemblies.",["artefact"]),
@@ -72,6 +73,7 @@ T = [
  ("canu_correct","Canu (correction)","correct",["ont","hifi"],"marbl/canu","canu",None,"Overlap-based correction and trimming, also a full assembler.","Slow; mostly superseded by HERRO for ONT.",[]),
  # map
  ("minimap2","minimap2","map",["ont","hifi","sr"],"lh3/minimap2","minimap2",None,"De facto long-read aligner; also spliced and assembly alignment.","Pick the preset matching chemistry (lr:hq for R10 SUP).",[]),
+ ("flashalign","FlashAlign","map",["ont","hifi"],"97YearsOldProgrammer/flashalign","flashalign",None,"Long-read aligner with diagonal-voting read placement and closed syncmers; ~2x minimap2 throughput on genomic reads.","New (bioRxiv 30 Nov 2026); not yet tested on metagenomes.",[]),
  ("pbmm2","pbmm2","map",["hifi"],"PacificBiosciences/pbmm2","pbmm2",None,"minimap2 wrapper for PacBio BAMs keeping kinetics/tags.","",[]),
  ("winnowmap","Winnowmap2","map",["ont","hifi"],"marbl/Winnowmap","winnowmap",None,"minimap2 variant robust in repeats.","",[]),
  ("bwamem2","BWA-MEM2","map",["sr"],"bwa-mem2/bwa-mem2","bwa-mem2",None,"Fast BWA-MEM reimplementation for short reads.","",[]),
@@ -93,6 +95,7 @@ T = [
  ("metaflye","metaFlye (Flye)","assemble",["ont","hifi"],"mikolmogorov/Flye","flye",None,"Repeat-graph assembler with metagenome mode.","Long-time long-read metagenome default.",[]),
  ("haricot","HARICOT","assemble",["ont"],"STORMgroup/HARICOT",None,None,"Assembles raw nanopore signal before basecalling (fuzzy de Bruijn graphs, Hough-transform overlaps).","Experimental (Nov 2026); isolate-tested, not metagenomes.",[]),
  ("gallifrey","Gallifrey","assemble",["hifi"],"BilkentCompGen/gallifrey",None,None,"HiFi assembler on a locally consistent de Bruijn graph; >6x faster than rust-mdbg at half the memory.","New (Nov 2026); tested on isolates/human, not metagenomes.",[]),
+ ("shasta","Shasta","assemble",["ont"],"paoloshasta/shasta","shasta",None,"Fast run-length/marker-graph long-read assembler.","Re-benchmarked Dec 2026 by Ryan Wick: comparable to other isolate assemblers; now in Autocycler helper.",[]),
  ("myloasm","myloasm","assemble",["ont","hifi"],"bluenote-1577/myloasm","myloasm",None,"Strain-resolving metagenome assembler for R10 and HiFi.","New; worth benchmarking against metaFlye.",[]),
  ("metamdbg","metaMDBG","assemble",["ont","hifi"],"GaetanBenoitDev/metaMDBG","metamdbg",None,"Minimizer de Bruijn graph metagenome assembler.","Fast, low memory; ONT support since v1.",[]),
  ("hifiasm","hifiasm","assemble",["hifi","ont"],"chhylp123/hifiasm","hifiasm",None,"Haplotype-resolved assembler; ONT simplex (--ont) supported.","Isolates and eukaryotes.",[]),
@@ -120,6 +123,8 @@ T = [
  ("metabat2","MetaBAT 2","bin",["ont","hifi","sr"],None,"metabat2","https://bitbucket.org/berkeleylab/metabat","Classic composition+coverage binner.","",[]),
  ("graphmb","GraphMB","bin",["ont"],"MicrobialDarkMatter/GraphMB","graphmb",None,"Uses the assembly graph to bin long-read assemblies.","",[]),
  ("binette","Binette","bin",["ont","hifi","sr"],"genotoul-bioinfo/Binette","binette",None,"Bin refinement across binners (DAS Tool successor approach).","",[]),
+ ("quickbin","QuickBin","bin",["ont","hifi","sr"],"bbushnell/BBTools","bbmap",None,"Fast BBTools binner using coverage and tetramer profiles.","Part of BBTools (bbmap package); added to mmlong2 1.3.0 extended binning mode.",[]),
+ ("lorbin","LorBin","bin",["ont","hifi"],"LorMeBioAI/LorBin",None,None,"Long-read metagenome binner (self-supervised embeddings + two-stage clustering).","Optional COMEBin alternative in mmlong2 1.3.0 (--use_lorbin).",[]),
  ("dastool","DAS Tool","bin",["ont","hifi","sr"],"cmks/DAS_Tool","das_tool",None,"Consensus bin selection.","",[]),
  # magqc
  ("checkm2","CheckM2","magqc",["ont","hifi","sr"],"chklovski/CheckM2","checkm2",None,"ML completeness/contamination for MAGs.","",[]),

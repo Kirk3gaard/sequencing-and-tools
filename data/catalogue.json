@@ -363,6 +363,23 @@
    ]
   },
   {
+   "id": "whittle",
+   "name": "whittle",
+   "step": "trim",
+   "platforms": [
+    "ont",
+    "hifi"
+   ],
+   "repo": "erdikilic/whittle",
+   "bioconda": "whittle",
+   "url": "https://github.com/erdikilic/whittle",
+   "desc": "Trims adapters, barcodes and primers, splits chimeric reads and filters long reads while rewriting MM/ML modification tags, ONT move tables and PacBio kinetics to stay base-consistent.",
+   "note": "Use before methylation calling on trimmed reads; other trimmers leave MM/ML offsets wrong (bioRxiv Nov 2026).",
+   "flags": [
+    "artefact"
+   ]
+  },
+  {
    "id": "lima",
    "name": "lima",
    "step": "trim",
@@ -689,6 +706,21 @@
    "flags": []
   },
   {
+   "id": "flashalign",
+   "name": "FlashAlign",
+   "step": "map",
+   "platforms": [
+    "ont",
+    "hifi"
+   ],
+   "repo": "97YearsOldProgrammer/flashalign",
+   "bioconda": "flashalign",
+   "url": "https://github.com/97YearsOldProgrammer/flashalign",
+   "desc": "Long-read aligner with diagonal-voting read placement and closed syncmers; ~2x minimap2 throughput on genomic reads.",
+   "note": "New (bioRxiv 30 Nov 2026); not yet tested on metagenomes.",
+   "flags": []
+  },
+  {
    "id": "pbmm2",
    "name": "pbmm2",
    "step": "map",
@@ -971,6 +1003,20 @@
    "url": "https://github.com/BilkentCompGen/gallifrey",
    "desc": "HiFi assembler on a locally consistent de Bruijn graph; >6x faster than rust-mdbg at half the memory.",
    "note": "New (Nov 2026); tested on isolates/human, not metagenomes.",
+   "flags": []
+  },
+  {
+   "id": "shasta",
+   "name": "Shasta",
+   "step": "assemble",
+   "platforms": [
+    "ont"
+   ],
+   "repo": "paoloshasta/shasta",
+   "bioconda": "shasta",
+   "url": "https://github.com/paoloshasta/shasta",
+   "desc": "Fast run-length/marker-graph long-read assembler.",
+   "note": "Re-benchmarked Dec 2026 by Ryan Wick: comparable to other isolate assemblers; now in Autocycler helper.",
    "flags": []
   },
   {
@@ -1345,6 +1391,37 @@
    "url": "https://github.com/genotoul-bioinfo/Binette",
    "desc": "Bin refinement across binners (DAS Tool successor approach).",
    "note": "",
+   "flags": []
+  },
+  {
+   "id": "quickbin",
+   "name": "QuickBin",
+   "step": "bin",
+   "platforms": [
+    "ont",
+    "hifi",
+    "sr"
+   ],
+   "repo": "bbushnell/BBTools",
+   "bioconda": "bbmap",
+   "url": "https://github.com/bbushnell/BBTools",
+   "desc": "Fast BBTools binner using coverage and tetramer profiles.",
+   "note": "Part of BBTools (bbmap package); added to mmlong2 1.3.0 extended binning mode.",
+   "flags": []
+  },
+  {
+   "id": "lorbin",
+   "name": "LorBin",
+   "step": "bin",
+   "platforms": [
+    "ont",
+    "hifi"
+   ],
+   "repo": "LorMeBioAI/LorBin",
+   "bioconda": null,
+   "url": "https://github.com/LorMeBioAI/LorBin",
+   "desc": "Long-read metagenome binner (self-supervised embeddings + two-stage clustering).",
+   "note": "Optional COMEBin alternative in mmlong2 1.3.0 (--use_lorbin).",
    "flags": []
   },
   {
