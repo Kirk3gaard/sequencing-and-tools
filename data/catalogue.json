@@ -872,6 +872,22 @@
    "flags": []
   },
   {
+   "id": "chimera",
+   "name": "Chimera",
+   "step": "profile",
+   "platforms": [
+    "ont",
+    "hifi",
+    "sr"
+   ],
+   "repo": "LoadStar822/Chimera",
+   "bioconda": null,
+   "url": "https://github.com/LoadStar822/Chimera",
+   "desc": "Read classifier and profiler that resolves ambiguous reads against whole genomes; indexes all of RefSeq.",
+   "note": "On CAMI II strain-madness long reads ~2x more reads correctly classified than the runner-up; conda via the malab channel (bioRxiv v2 Dec 2026).",
+   "flags": []
+  },
+  {
    "id": "metabuli",
    "name": "Metabuli",
    "step": "profile",
@@ -1940,6 +1956,20 @@
    "url": "https://github.com/MrOlm/inStrain",
    "desc": "Microdiversity and strain comparison in metagenomes.",
    "note": "Built around short-read error profiles.",
+   "flags": []
+  },
+  {
+   "id": "zipstrain",
+   "name": "ZipStrain",
+   "step": "variants",
+   "platforms": [
+    "sr"
+   ],
+   "repo": "OlmLab/ZipStrain",
+   "bioconda": "zipstrain",
+   "url": "https://github.com/OlmLab/ZipStrain",
+   "desc": "Strain-resolved metagenomic profiling and genome comparison, up to ~1000x faster than existing methods, with a Nextflow pipeline.",
+   "note": "Olm lab successor to inStrain-style analysis (bioRxiv v2 Dec 2026); bacteria and phages.",
    "flags": []
   },
   {

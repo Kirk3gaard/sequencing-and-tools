@@ -85,6 +85,7 @@ T = [
  ("bracken","Bracken","profile",["ont","hifi","sr"],"jenniferlu717/Bracken","bracken",None,"Re-estimates abundances from Kraken output.","",[]),
  ("centrifuger","Centrifuger","profile",["ont","hifi","sr"],"mourisl/centrifuger","centrifuger",None,"Memory-efficient read classifier (compressed index).","",[]),
  ("sylph","sylph","profile",["ont","hifi","sr"],"bluenote-1577/sylph","sylph",None,"Fast ANI-based species profiling against GTDB and others.","Strong default for profiling against GTDB.",[]),
+ ("chimera","Chimera","profile",["ont","hifi","sr"],"LoadStar822/Chimera",None,None,"Read classifier and profiler that resolves ambiguous reads against whole genomes; indexes all of RefSeq.","On CAMI II strain-madness long reads ~2x more reads correctly classified than the runner-up; conda via the malab channel (bioRxiv v2 Dec 2026).",[]),
  ("metabuli","Metabuli","profile",["ont","hifi","sr"],"steineggerlab/Metabuli","metabuli",None,"Classification using DNA and amino-acid k-mers jointly.","",[]),
  ("emu","Emu","profile",["ont","hifi"],"treangenlab/emu","emu",None,"Full-length 16S abundance estimation by EM.","For long-read 16S amplicons.",[]),
  ("metaphlan","MetaPhlAn 4","profile",["sr"],"biobakery/MetaPhlAn","metaphlan",None,"Marker-gene profiler.","Short-read oriented; human-gut biased database.",[]),
@@ -163,6 +164,7 @@ T = [
  ("clair3","Clair3","variants",["ont","hifi","sr"],"HKU-BAL/Clair3","clair3",None,"Deep-learning small-variant caller.","",[]),
  ("sniffles2","Sniffles2","variants",["ont","hifi"],"fritzsedlazeck/Sniffles","sniffles",None,"Structural variant caller.","",[]),
  ("instrain","inStrain","variants",["sr","hifi"],"MrOlm/inStrain","instrain",None,"Microdiversity and strain comparison in metagenomes.","Built around short-read error profiles.",[]),
+ ("zipstrain","ZipStrain","variants",["sr"],"OlmLab/ZipStrain","zipstrain",None,"Strain-resolved metagenomic profiling and genome comparison, up to ~1000x faster than existing methods, with a Nextflow pipeline.","Olm lab successor to inStrain-style analysis (bioRxiv v2 Dec 2026); bacteria and phages.",[]),
  ("strainy","Strainy","variants",["ont","hifi"],"katerinakazantseva/strainy","strainy",None,"Strain phasing of long-read metagenome assemblies.","",[]),
  ("floria","Floria","variants",["ont","hifi","sr"],"bluenote-1577/floria","floria",None,"Fast strain haplotype phasing in metagenomes.","",[]),
  # coverage
