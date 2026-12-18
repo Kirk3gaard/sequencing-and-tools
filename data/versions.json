@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "tools": {
   "minknow": {},
   "pod5": {
@@ -48,6 +48,9 @@
    "version": "2026.1.0",
    "date": "2026-10-29",
    "source": "github release"
+  },
+  "virocatch": {
+   "last_commit": "2026-12-07"
   },
   "bclconvert": {},
   "bases2fastq": {},
@@ -213,8 +216,8 @@
    },
    "last_commit": "2026-12-08",
    "bioconda": {
-    "version": "1.0.0",
-    "date": "2026-11-09"
+    "version": "1.2.0",
+    "date": "2026-12-13"
    },
    "version": "1.2.0",
    "date": "2026-12-08",
@@ -291,12 +294,29 @@
   },
   "bbduk": {
    "bioconda": {
-    "version": "40.06",
-    "date": "2026-11-29"
+    "version": "40.07",
+    "date": "2026-12-14"
    },
-   "version": "40.06",
-   "date": "2026-11-29",
+   "version": "40.07",
+   "date": "2026-12-14",
    "source": "bioconda"
+  },
+  "badread": {
+   "github": {
+    "version": "v0.6.0",
+    "title": "Badread v0.6.0",
+    "date": "2026-12-15",
+    "href": "https://github.com/rrwick/Badread/releases/tag/v0.6.0",
+    "kind": "release"
+   },
+   "last_commit": "2026-12-15",
+   "bioconda": {
+    "version": "0.6.0",
+    "date": "2026-12-18"
+   },
+   "version": "0.6.0",
+   "date": "2026-12-15",
+   "source": "github release"
   },
   "nanoplot": {
    "github": {
@@ -340,7 +360,7 @@
     "href": "https://github.com/wdecoster/cramino/releases/tag/v2.0.0",
     "kind": "release"
    },
-   "last_commit": "2026-12-01",
+   "last_commit": "2026-12-13",
    "bioconda": {
     "version": "2.0.0",
     "date": "2026-09-24"
@@ -425,7 +445,7 @@
     "href": "https://github.com/shenwei356/seqkit/releases/tag/v2.14.0",
     "kind": "release"
    },
-   "last_commit": "2026-12-09",
+   "last_commit": "2026-12-17",
    "bioconda": {
     "version": "2.14.0",
     "date": "2026-09-24"
@@ -476,7 +496,7 @@
     "href": "https://github.com/MultiQC/MultiQC/releases/tag/v1.35",
     "kind": "release"
    },
-   "last_commit": "2026-12-03",
+   "last_commit": "2026-12-16",
    "bioconda": {
     "version": "1.35",
     "date": "2026-05-13"
@@ -500,15 +520,15 @@
   },
   "herro": {
    "github": {
-    "version": "v0.1.1",
-    "title": "HERRO v0.1.1",
-    "date": "2026-04-13",
-    "href": "https://github.com/lbcb-sci/herro/releases/tag/v0.1.1",
+    "version": "v0.1.2",
+    "title": "HERRO v0.1.2",
+    "date": "2026-12-16",
+    "href": "https://github.com/lbcb-sci/herro/releases/tag/v0.1.2",
     "kind": "release"
    },
-   "last_commit": "2026-06-05",
-   "version": "0.1.1",
-   "date": "2026-04-13",
+   "last_commit": "2026-12-18",
+   "version": "0.1.2",
+   "date": "2026-12-16",
    "source": "github release"
   },
   "canu_correct": {
@@ -621,7 +641,7 @@
     "href": "https://github.com/BenLangmead/bowtie2/releases/tag/v2.5.5",
     "kind": "release"
    },
-   "last_commit": "2026-12-10",
+   "last_commit": "2026-12-16",
    "bioconda": {
     "version": "2.5.5",
     "date": "2026-02-20"
@@ -638,7 +658,7 @@
     "href": "https://github.com/ksahlin/strobealign/releases/tag/v0.20.0",
     "kind": "release"
    },
-   "last_commit": "2026-12-10",
+   "last_commit": "2026-12-17",
    "bioconda": {
     "version": "0.20.0",
     "date": "2026-11-06"
@@ -655,7 +675,7 @@
     "href": "https://github.com/samtools/samtools/releases/tag/1.25",
     "kind": "release"
    },
-   "last_commit": "2026-11-26",
+   "last_commit": "2026-12-17",
    "bioconda": {
     "version": "1.25",
     "date": "2026-10-27"
@@ -1020,17 +1040,17 @@
    "github": {
     "version": "r20261126",
     "title": "r20261126",
-    "date": "2026-11-26",
+    "date": "2026-12-12",
     "href": "https://github.com/voutcn/megahit/releases/tag/r20261126",
     "kind": "release"
    },
-   "last_commit": "2026-12-07",
+   "last_commit": "2026-12-12",
    "bioconda": {
     "version": "1.2.9",
     "date": "2019-10-15"
    },
    "version": "20261126",
-   "date": "2026-11-26",
+   "date": "2026-12-12",
    "source": "github release"
   },
   "spades": {
@@ -1207,7 +1227,7 @@
     "href": "https://github.com/BigDataBiology/SemiBin/releases/tag/v2.6.2",
     "kind": "release"
    },
-   "last_commit": "2026-12-07",
+   "last_commit": "2026-12-09",
    "bioconda": {
     "version": "2.6.2",
     "date": "2026-12-07"
@@ -1312,19 +1332,19 @@
   },
   "quickbin": {
    "github": {
-    "version": "v40.06",
-    "title": "v40.06",
-    "date": "2026-11-26",
-    "href": "https://github.com/bbushnell/BBTools/releases/tag/v40.06",
+    "version": "v40.07",
+    "title": "BBTools v40.07",
+    "date": "2026-12-12",
+    "href": "https://github.com/bbushnell/BBTools/releases/tag/v40.07",
     "kind": "release"
    },
-   "last_commit": "2026-12-11",
+   "last_commit": "2026-12-17",
    "bioconda": {
-    "version": "40.06",
-    "date": "2026-11-29"
+    "version": "40.07",
+    "date": "2026-12-14"
    },
-   "version": "40.06",
-   "date": "2026-11-26",
+   "version": "40.07",
+   "date": "2026-12-12",
    "source": "github release"
   },
   "lorbin": {
@@ -1418,8 +1438,8 @@
    },
    "last_commit": "2026-12-09",
    "bioconda": {
-    "version": "4.0.6",
-    "date": "2026-12-01"
+    "version": "4.0.7",
+    "date": "2026-12-12"
    },
    "version": "4.0.7",
    "date": "2026-12-09",
@@ -1433,7 +1453,7 @@
     "href": "https://github.com/wwood/galah/releases/tag/v0.8.0",
     "kind": "release"
    },
-   "last_commit": "2026-12-11",
+   "last_commit": "2026-12-13",
    "bioconda": {
     "version": "0.8.0",
     "date": "2026-12-02"
@@ -1572,15 +1592,15 @@
    },
    "last_commit": "2026-08-13",
    "bioconda": {
-    "version": "2.1.15",
-    "date": "2026-07-02"
+    "version": "3.0.0b6",
+    "date": "2026-12-17"
    },
-   "version": "2.1.15",
-   "date": "2026-05-22",
-   "source": "github release"
+   "version": "3.0.0b6",
+   "date": "2026-12-17",
+   "source": "bioconda"
   },
   "dram": {
-   "last_commit": "2026-12-04",
+   "last_commit": "2026-12-18",
    "bioconda": {
     "version": "1.5.0",
     "date": "2024-03-25"
@@ -1608,19 +1628,19 @@
   },
   "amrfinder": {
    "github": {
-    "version": "amrfinder_v4.2.7",
-    "title": "AMRFinderPlus v4.2.7",
-    "date": "2026-01-26",
-    "href": "https://github.com/ncbi/amr/releases/tag/amrfinder_v4.2.7",
+    "version": "amrfinder_v4.2.22",
+    "title": "AMRFinderPlus v4.2.22",
+    "date": "2026-12-14",
+    "href": "https://github.com/ncbi/amr/releases/tag/amrfinder_v4.2.22",
     "kind": "release"
    },
-   "last_commit": "2026-08-10",
+   "last_commit": "2026-12-14",
    "bioconda": {
-    "version": "4.2.7",
-    "date": "2026-01-28"
+    "version": "4.2.22",
+    "date": "2026-12-15"
    },
-   "version": "4.2.7",
-   "date": "2026-01-26",
+   "version": "4.2.22",
+   "date": "2026-12-14",
    "source": "github release"
   },
   "genomad": {
@@ -1648,7 +1668,7 @@
     "href": "https://github.com/bbuchfink/diamond/releases/tag/v2.2.9",
     "kind": "release"
    },
-   "last_commit": "2026-11-19",
+   "last_commit": "2026-12-16",
    "bioconda": {
     "version": "2.2.9",
     "date": "2026-11-16"
@@ -1665,7 +1685,7 @@
     "href": "https://github.com/soedinglab/MMseqs2/releases/tag/20-ae60e",
     "kind": "release"
    },
-   "last_commit": "2026-12-02",
+   "last_commit": "2026-12-16",
    "bioconda": {
     "version": "17.b804f",
     "date": "2025-01-18"
@@ -1759,6 +1779,9 @@
    "date": "2026-10-06",
    "source": "github release"
   },
+  "ont_region_report": {
+   "last_commit": "2026-07-23"
+  },
   "methbat": {
    "github": {
     "version": "v1.2.0",
@@ -1793,7 +1816,7 @@
     "href": "https://github.com/HKU-BAL/Clair3/releases/tag/v2.0.6",
     "kind": "release"
    },
-   "last_commit": "2026-12-06",
+   "last_commit": "2026-12-13",
    "bioconda": {
     "version": "2.0.6",
     "date": "2026-11-29"
@@ -1844,7 +1867,7 @@
     "href": "https://github.com/OlmLab/ZipStrain/releases/tag/v2.0.1",
     "kind": "release"
    },
-   "last_commit": "2026-12-03",
+   "last_commit": "2026-12-18",
    "bioconda": {
     "version": "2.0.1",
     "date": "2026-12-06"
@@ -1895,7 +1918,7 @@
     "href": "https://github.com/wwood/CoverM/releases/tag/v0.8.0",
     "kind": "release"
    },
-   "last_commit": "2026-12-08",
+   "last_commit": "2026-12-14",
    "bioconda": {
     "version": "0.8.0",
     "date": "2026-07-08"
@@ -2032,7 +2055,7 @@
     "href": "https://github.com/Serka-M/mmlong2/releases/tag/v.1.3.0",
     "kind": "release"
    },
-   "last_commit": "2026-12-03",
+   "last_commit": "2026-12-13",
    "version": "1.3.0",
    "date": "2026-12-03",
    "source": "github release"
@@ -2062,7 +2085,7 @@
     "href": "https://github.com/snakemake/snakemake/releases/tag/v9.27.2",
     "kind": "release"
    },
-   "last_commit": "2026-12-09",
+   "last_commit": "2026-12-16",
    "bioconda": {
     "version": "9.27.2",
     "date": "2026-11-18"
@@ -2073,19 +2096,19 @@
   },
   "nextflow": {
    "github": {
-    "version": "v26.11.0-edge",
-    "title": "Version 26.11.0-edge",
-    "date": "2026-11-18",
-    "href": "https://github.com/nextflow-io/nextflow/releases/tag/v26.11.0-edge",
+    "version": "v26.12.0-edge",
+    "title": "Version 26.12.0-edge",
+    "date": "2026-12-15",
+    "href": "https://github.com/nextflow-io/nextflow/releases/tag/v26.12.0-edge",
     "kind": "release"
    },
-   "last_commit": "2026-12-10",
+   "last_commit": "2026-12-17",
    "bioconda": {
-    "version": "26.10.7",
-    "date": "2026-11-22"
+    "version": "26.10.8",
+    "date": "2026-12-11"
    },
-   "version": "26.11.0-edge",
-   "date": "2026-11-18",
+   "version": "26.12.0-edge",
+   "date": "2026-12-15",
    "source": "github release"
   },
   "bandageng": {
@@ -2096,7 +2119,7 @@
     "href": "https://github.com/asl/BandageNG/releases/tag/v2026.12.1",
     "kind": "release"
    },
-   "last_commit": "2026-12-02",
+   "last_commit": "2026-12-16",
    "version": "2026.12.1",
    "date": "2026-12-02",
    "source": "github release"
@@ -2109,7 +2132,7 @@
     "href": "https://github.com/igvteam/igv/releases/tag/v2.19.9",
     "kind": "release"
    },
-   "last_commit": "2026-12-10",
+   "last_commit": "2026-12-17",
    "version": "2.19.9",
    "date": "2026-11-20",
    "source": "github release"
@@ -2122,7 +2145,7 @@
     "href": "https://github.com/merenlab/anvio/releases/tag/v9",
     "kind": "release"
    },
-   "last_commit": "2026-12-10",
+   "last_commit": "2026-12-16",
    "version": "9",
    "date": "2026-04-01",
    "source": "github release"

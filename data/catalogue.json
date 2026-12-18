@@ -149,6 +149,20 @@
    "flags": []
   },
   {
+   "id": "virocatch",
+   "name": "ViroCatch",
+   "step": "acq",
+   "platforms": [
+    "ont"
+   ],
+   "repo": "CSB5/ViroCatch",
+   "bioconda": null,
+   "url": "https://github.com/CSB5/ViroCatch",
+   "desc": "Nanopore adaptive sampling for divergent viruses: minimap2 plus a CNN decides which reads to keep in real time.",
+   "note": "Beat minimap2 and ReadBouncer enrichment by 26-54% at 0.01% spike-in in wastewater playback (bioRxiv Dec 2026).",
+   "flags": []
+  },
+  {
    "id": "bclconvert",
    "name": "BCL Convert / DRAGEN",
    "step": "acq",
@@ -473,6 +487,23 @@
    "url": "https://sourceforge.net/projects/bbmap/",
    "desc": "k-mer based adapter, contaminant and phiX removal.",
    "note": "Fast decontamination of short reads.",
+   "flags": [
+    "artefact"
+   ]
+  },
+  {
+   "id": "badread",
+   "name": "Badread",
+   "step": "qc",
+   "platforms": [
+    "ont",
+    "hifi"
+   ],
+   "repo": "rrwick/Badread",
+   "bioconda": "badread",
+   "url": "https://github.com/rrwick/Badread",
+   "desc": "Long-read simulator with realistic errors, chimeras, adapters and junk reads, for benchmarking pipelines.",
+   "note": "v0.6 (Dec 2026) is a Rust rewrite, >100x faster and multithreaded; v0.5.0 keeps seed-identical output to the Python v0.4.2.",
    "flags": [
     "artefact"
    ]
@@ -1880,6 +1911,20 @@
    "url": "https://github.com/adamewing/methylartist",
    "desc": "Methylation plots from modified-base BAMs.",
    "note": "",
+   "flags": []
+  },
+  {
+   "id": "ont_region_report",
+   "name": "ont-region-report",
+   "step": "methyl",
+   "platforms": [
+    "ont"
+   ],
+   "repo": "elissonnog/ont-region-report",
+   "bioconda": null,
+   "url": "https://github.com/elissonnog/ont-region-report",
+   "desc": "Per-region reports of ONT modified-base calls with the coverage and haplotype evidence behind each estimate.",
+   "note": "bioRxiv Dec 2026.",
    "flags": []
   },
   {

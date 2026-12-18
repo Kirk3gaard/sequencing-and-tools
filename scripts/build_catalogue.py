@@ -32,6 +32,7 @@ T = [
  ("pod5","pod5","acq",["ont"],"nanoporetech/pod5-file-format","pod5",None,"Reference library and CLI for ONT's POD5 raw-signal format.","Use for merging/subsetting raw data before re-basecalling.",[]),
  ("slow5tools","slow5tools","acq",["ont"],"hasindu2008/slow5tools","slow5tools",None,"Convert, index and subset raw signal in the open SLOW5/BLOW5 format.","Compact archival alternative to POD5.",[]),
  ("readfish","readfish","acq",["ont"],"LooseLab/readfish",None,None,"Adaptive sampling (read-until) with custom targets and logic.","For depletion/enrichment beyond the MinKNOW built-in.",[]),
+ ("virocatch","ViroCatch","acq",["ont"],"CSB5/ViroCatch",None,None,"Nanopore adaptive sampling for divergent viruses: minimap2 plus a CNN decides which reads to keep in real time.","Beat minimap2 and ReadBouncer enrichment by 26-54% at 0.01% spike-in in wastewater playback (bioRxiv Dec 2026).",[]),
  ("bclconvert","BCL Convert / DRAGEN","acq",["sr"],None,None,"https://support.illumina.com/sequencing/sequencing_software/bcl-convert.html","Illumina BCL to FASTQ conversion and demultiplexing.","Proprietary; adapter trimming optional in sample sheet.",[]),
  ("bases2fastq","bases2fastq","acq",["sr"],None,None,"https://docs.elembio.io/docs/bases2fastq/","Element AVITI base-file to FASTQ conversion and demultiplexing.","Proprietary.",[]),
  # basecalling
@@ -56,6 +57,7 @@ T = [
  ("fastp","fastp","trim",["sr"],"OpenGene/fastp","fastp",None,"All-in-one short-read trimming, filtering and QC report.","Default first step for Illumina/Element/MGI reads.",["artefact"]),
  ("bbduk","BBDuk (BBTools)","trim",["sr"],None,"bbmap","https://sourceforge.net/projects/bbmap/","k-mer based adapter, contaminant and phiX removal.","Fast decontamination of short reads.",["artefact"]),
  # qc
+ ("badread","Badread","qc",["ont","hifi"],"rrwick/Badread","badread",None,"Long-read simulator with realistic errors, chimeras, adapters and junk reads, for benchmarking pipelines.","v0.6 (Dec 2026) is a Rust rewrite, >100x faster and multithreaded; v0.5.0 keeps seed-identical output to the Python v0.4.2.",["artefact"]),
  ("nanoplot","NanoPlot","qc",["ont","hifi"],"wdecoster/NanoPlot","nanoplot",None,"Length/quality plots and stats for long reads.","Quick per-run summary.",[]),
  ("nanocomp","NanoComp","qc",["ont","hifi"],"wdecoster/nanocomp","nanocomp",None,"Compare several long-read datasets side by side.","",[]),
  ("cramino","cramino","qc",["ont","hifi"],"wdecoster/cramino","cramino",None,"Very fast summary stats from BAM/CRAM.","Stats straight from unaligned Dorado BAMs.",[]),
@@ -158,6 +160,7 @@ T = [
  ("microbemod","MicrobeMod","methyl",["ont"],"cultivarium/MicrobeMod",None,None,"Bacterial methylation motifs and R-M system annotation.","",[]),
  ("hammerhead","Hammerhead","methyl",["ont"],"lrslab/Hammerhead",None,None,"De novo detection of bacterial 4mC, 5mC and 6mA sites from strand-specific basecall mismatches between forward and reverse reads (no raw signal or control needed).","Genome Res 2024; CityU HK filed a US patent on the method (US 2026/0375280 A1, Nov 2026).",[]),
  ("methylartist","methylartist","methyl",["ont","hifi"],"adamewing/methylartist","methylartist",None,"Methylation plots from modified-base BAMs.","",[]),
+ ("ont_region_report","ont-region-report","methyl",["ont"],"elissonnog/ont-region-report",None,None,"Per-region reports of ONT modified-base calls with the coverage and haplotype evidence behind each estimate.","bioRxiv Dec 2026.",[]),
  ("methbat","MethBat","methyl",["hifi"],"PacificBiosciences/MethBat",None,None,"PacBio methylation analysis toolkit.","Replaces pb-CpG-tools.",[]),
  ("pbcpg","pb-CpG-tools","methyl",["hifi"],"PacificBiosciences/pb-CpG-tools",None,None,"CpG pileups from HiFi.","Superseded by MethBat.",["legacy"]),
  # variants
