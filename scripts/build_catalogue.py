@@ -145,6 +145,7 @@ T = [
  ("bakta","Bakta","annotate",["ont","hifi","sr"],"oschwengers/bakta","bakta",None,"Standardised bacterial genome annotation.","Successor to Prokka.",[]),
  ("prokka","Prokka","annotate",["ont","hifi","sr"],"tseemann/prokka","prokka",None,"Rapid prokaryotic annotation.","Little development; prefer Bakta.",["legacy"]),
  ("pyrodigal","Pyrodigal","annotate",["ont","hifi","sr"],"althonos/pyrodigal","pyrodigal",None,"Fast Prodigal gene calling in Python.","",[]),
+ ("deepgenefinder","DeepGeneFinder","annotate",["ont","hifi","sr"],"burstein-lab/DeepGeneFinder",None,None,"Compact neural-network gene caller for prokaryotic genomes and metagenomes; GPU or CPU.","CAMI II F1 0.876 vs 0.861 MetaGeneMark-2 and 0.846 Prodigal-meta, better start sites, 3.7x faster than Prodigal (bioRxiv Dec 2026).",[]),
  ("eggnog","eggNOG-mapper","annotate",["ont","hifi","sr"],"eggnogdb/eggnog-mapper","eggnog-mapper",None,"Orthology-based functional annotation.","",[]),
  ("dram","DRAM","annotate",["ont","hifi","sr"],"WrightonLabCSU/DRAM","dram",None,"Metabolic annotation and summaries for MAGs.","",[]),
  ("antismash","antiSMASH","annotate",["ont","hifi","sr"],"antismash/antismash","antismash",None,"Biosynthetic gene cluster detection.","Long-read MAGs give far more complete BGCs.",[]),
@@ -161,6 +162,8 @@ T = [
  ("hammerhead","Hammerhead","methyl",["ont"],"lrslab/Hammerhead",None,None,"De novo detection of bacterial 4mC, 5mC and 6mA sites from strand-specific basecall mismatches between forward and reverse reads (no raw signal or control needed).","Genome Res 2024; CityU HK filed a US patent on the method (US 2026/0375280 A1, Nov 2026).",[]),
  ("methylartist","methylartist","methyl",["ont","hifi"],"adamewing/methylartist","methylartist",None,"Methylation plots from modified-base BAMs.","",[]),
  ("ont_region_report","ont-region-report","methyl",["ont"],"elissonnog/ont-region-report",None,None,"Per-region reports of ONT modified-base calls with the coverage and haplotype evidence behind each estimate.","bioRxiv Dec 2026.",[]),
+ ("epidelo","epiDELO","methyl",["ont"],"jdenkena/epidelo",None,None,"Reference-free deconvolution of nanopore reads into groups with shared methylation patterns, with haplotype integration.","Human-focused (bioRxiv Dec 2026); the read-clustering idea may transfer to strain/population separation by methylation.",[]),
+ ("nanalogue","nanalogue","methyl",["ont","hifi"],"DNAReplicationLab/nanalogue",None,None,"Rust library and CLI for single-molecule analysis of base modifications in BAM files (per-read windows, filtering, summaries).","Basis of Nanalogue-chat, a sandboxed natural-language interface (bioRxiv Dec 2026).",[]),
  ("methbat","MethBat","methyl",["hifi"],"PacificBiosciences/MethBat",None,None,"PacBio methylation analysis toolkit.","Replaces pb-CpG-tools.",[]),
  ("pbcpg","pb-CpG-tools","methyl",["hifi"],"PacificBiosciences/pb-CpG-tools",None,None,"CpG pileups from HiFi.","Superseded by MethBat.",["legacy"]),
  # variants

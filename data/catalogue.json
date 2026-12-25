@@ -1700,6 +1700,22 @@
    "flags": []
   },
   {
+   "id": "deepgenefinder",
+   "name": "DeepGeneFinder",
+   "step": "annotate",
+   "platforms": [
+    "ont",
+    "hifi",
+    "sr"
+   ],
+   "repo": "burstein-lab/DeepGeneFinder",
+   "bioconda": null,
+   "url": "https://github.com/burstein-lab/DeepGeneFinder",
+   "desc": "Compact neural-network gene caller for prokaryotic genomes and metagenomes; GPU or CPU.",
+   "note": "CAMI II F1 0.876 vs 0.861 MetaGeneMark-2 and 0.846 Prodigal-meta, better start sites, 3.7x faster than Prodigal (bioRxiv Dec 2026).",
+   "flags": []
+  },
+  {
    "id": "eggnog",
    "name": "eggNOG-mapper",
    "step": "annotate",
@@ -1925,6 +1941,35 @@
    "url": "https://github.com/elissonnog/ont-region-report",
    "desc": "Per-region reports of ONT modified-base calls with the coverage and haplotype evidence behind each estimate.",
    "note": "bioRxiv Dec 2026.",
+   "flags": []
+  },
+  {
+   "id": "epidelo",
+   "name": "epiDELO",
+   "step": "methyl",
+   "platforms": [
+    "ont"
+   ],
+   "repo": "jdenkena/epidelo",
+   "bioconda": null,
+   "url": "https://github.com/jdenkena/epidelo",
+   "desc": "Reference-free deconvolution of nanopore reads into groups with shared methylation patterns, with haplotype integration.",
+   "note": "Human-focused (bioRxiv Dec 2026); the read-clustering idea may transfer to strain/population separation by methylation.",
+   "flags": []
+  },
+  {
+   "id": "nanalogue",
+   "name": "nanalogue",
+   "step": "methyl",
+   "platforms": [
+    "ont",
+    "hifi"
+   ],
+   "repo": "DNAReplicationLab/nanalogue",
+   "bioconda": null,
+   "url": "https://github.com/DNAReplicationLab/nanalogue",
+   "desc": "Rust library and CLI for single-molecule analysis of base modifications in BAM files (per-read windows, filtering, summaries).",
+   "note": "Basis of Nanalogue-chat, a sandboxed natural-language interface (bioRxiv Dec 2026).",
    "flags": []
   },
   {
